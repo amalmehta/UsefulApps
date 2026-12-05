@@ -23,7 +23,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://amalmehta.github.io/UsefulApps/"
+SITE = "https://amalmehta.com/UsefulApps/"
 PLACEHOLDERS = ("REPLACE-ME", "REPLACE-WITH", "example.com")
 OWNER = "amalmehta"
 

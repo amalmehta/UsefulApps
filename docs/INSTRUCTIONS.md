@@ -49,6 +49,6 @@ The second also goes online. It fails if a card's link doesn't answer 200, a lin
 
 ## Deploy
 
-GitHub Pages serves the `main` branch root. Run the check, commit, and push to `main`; the site updates within a minute or two at <https://amalmehta.github.io/UsefulApps/>.
+GitHub Pages serves the `main` branch root. Run the check, commit, and push to `main`; the site updates within a minute or two at <https://amalmehta.com/UsefulApps/>.
 
 The favicon PNGs and the Open Graph image (`images/og.png`, 1200 × 630) are rebuilt by `sh scripts/make-images.sh` (needs `rsvg-convert` and Google Chrome); edit `scripts/og.html` to change the card. Re-run it if an app's icon changes. The README screenshot (`docs/images/page.webp`) was rendered with headless Chrome.

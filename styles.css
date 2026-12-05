@@ -1,4 +1,4 @@
-/* Useful Apps: the same palette and type as the portfolio (amalmehta.github.io/PortfolioWebsite),
+/* Useful Apps: the same palette and type as the portfolio (amalmehta.com),
    so the two read as one family. Fonts are self-hosted (SIL OFL, see fonts/OFL-*.txt). */
 @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("fonts/newsreader-latin.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); }
@@ -128,3 +128,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .footer { padding-top: 1.5rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
 .footer p { margin: 0; }
 .footer a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* Page transitions: the same slow cross-fade as the portfolio, so moving between the two is one smooth fade
+   both ways (browsers that support it) */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.7s; animation-timing-function: ease-in-out; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }

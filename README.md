@@ -2,7 +2,7 @@
 
 A small public page showing Amal Mehta's suite of useful apps, each with its icon, what it does, its platforms, its price and one next step.
 
-**[Open the site →](https://amalmehta.github.io/UsefulApps/)**
+**[Open the site →](https://amalmehta.com/UsefulApps/)**
 
 ![The Useful Apps page: a short intro, then the apps you can use today in two columns, each with an icon, a screenshot, three bullets, platform badges, a price and an action](docs/images/page.webp)
 
